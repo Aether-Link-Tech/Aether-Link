@@ -21,7 +21,7 @@
   <section class="page-hero py-16">
     <div class="relative mx-auto max-w-3xl px-4">
       <h1 class="text-3xl sm:text-4xl font-bold">Shotor AI Privacy Policy</h1>
-      <p class="mt-3 text-muted">Last updated: 16 November 2026</p>
+      <p class="mt-3 text-muted">Last updated: 22 November 2026</p>
     </div>
   </section>
 
@@ -49,14 +49,15 @@
       <div>
         <h2 class="text-xl font-bold">3. The AI</h2>
         <ul class="mt-2 list-disc pl-6 space-y-1">
-          <li><strong>On-phone AI.</strong> By default, the AI runs entirely on your phone. Nothing you give it leaves the device.</li>
-          <li><strong>Optional online AI.</strong> If you (or your organisation's administrator) add an online AI key in Settings, the text of email messages and your chat questions are sent to Cloudflare Workers AI to create summaries, reply suggestions and answers faster. Before sending, the app removes phone numbers, bank and card numbers, email signatures and older quoted messages. Reports, documents and attachments are never sent online; they are always processed on your phone. Cloudflare's handling of this data is described in <a class="text-brand underline" href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>. You can turn the online AI off at any time in Settings.</li>
+          <li><strong>Which AI.</strong> The app's AI features (email sorting, summaries and reply suggestions, document and report summaries, answers to your questions, daily briefs and meeting notes) are produced by Cloudflare Workers AI, using an AI key that you or your organisation's administrator enter in Settings. Without a key, these features are off.</li>
+          <li><strong>What is sent.</strong> Only the text needed for the answer you asked for: the email, the document text or your question. Before anything leaves the phone, the app replaces the "private words" you list in Settings (for example company, client or project names) with placeholders and puts the real names back on the phone, and it removes phone numbers, bank and card numbers, email signatures and older quoted messages. Files themselves are opened on the phone; only their text is sent. Each request also tells the AI to treat the text as confidential and use it only for that answer.</li>
+          <li><strong>What is not kept by us.</strong> Aether Nova has no server and receives none of this. Cloudflare's handling of the requests is described in <a class="text-brand underline" href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>; Cloudflare states that it does not use Workers AI requests to train AI models. You can remove the AI key at any time in Settings, which turns the AI features off.</li>
         </ul>
       </div>
 
       <div>
         <h2 class="text-xl font-bold">4. Calendar, notifications and files</h2>
-        <p class="mt-2">With your permission, the app reads and adds events in your phone's calendar to show your meetings and remind you of them, and shows notifications. Files you open or share into the app are read on the phone to create summaries. None of this is uploaded by the app.</p>
+        <p class="mt-2">With your permission, the app reads and adds events in your phone's calendar to show your meetings and remind you of them, and shows notifications. Files you open or share into the app are opened on the phone; to create a summary, their text is sent to the AI as described in section 3. Calendar entries are only sent to the AI when you ask about your meetings.</p>
       </div>
 
       <div>
