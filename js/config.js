@@ -14,8 +14,8 @@ window.AETHER_CONFIG = {
   email: "aether.link.pk@gmail.com",
 
   phone: "",        // e.g. "+92 300 0000000"
-  whatsapp: "",     // digits only, with country code, e.g. "923000000000"
-  address: "",      // e.g. "Lahore, Pakistan"
+  whatsapp: "923005043327",     // digits only, with country code, e.g. "923000000000"
+  address: "Mansehra, Pakistan",      // e.g. "Lahore, Pakistan"
   hours: "",        // e.g. "Mon - Fri, 9:00 AM - 6:00 PM"
   introVideo: "",   // YouTube link for the "Watch Intro" button (hidden while empty)
   portfolio: "assets/aether-nova-portfolio.pdf",  // Company portfolio PDF for the download links (hidden while empty)
@@ -27,6 +27,7 @@ window.AETHER_CONFIG = {
   // Add or remove social links freely. Supported icons: linkedin, github, x, facebook, instagram
   social: {
     linkedin: "https://www.linkedin.com/company/135697817/",
-    github: "https://github.com/Aether-Link-Tech"
+    github: "https://github.com/Aether-Link-Tech",
+    instagram: "https://www.instagram.com/aether_link_official/"
   }
 };
