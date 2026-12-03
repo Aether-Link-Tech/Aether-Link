@@ -79,7 +79,8 @@
             '<p class="text-sm leading-relaxed max-w-xs">Intelligent software, brilliantly built. AI, data and software solutions for growing businesses.</p>' +
             '<div class="flex gap-2.5 mt-5">' + social + '</div></div>' +
           '<div><h4 class="text-white font-semibold mb-3">Company</h4>' +
-            '<a data-nav class="foot-link" href="index.html">Home</a><a data-nav class="foot-link" href="about.html">About</a><a data-nav class="foot-link" href="projects.html">Projects</a><a data-nav class="foot-link" href="resources.html">Resources</a><a data-nav class="foot-link" href="contact.html">Contact</a></div>' +
+            '<a data-nav class="foot-link" href="index.html">Home</a><a data-nav class="foot-link" href="about.html">About</a><a data-nav class="foot-link" href="projects.html">Projects</a><a data-nav class="foot-link" href="resources.html">Resources</a><a data-nav class="foot-link" href="contact.html">Contact</a>' +
+            (C.portfolio ? '<a class="foot-link" href="' + C.portfolio + '" target="_blank" rel="noopener">Company Portfolio (PDF)</a>' : '') + '</div>' +
           '<div><h4 class="text-white font-semibold mb-3">Services</h4>' +
             '<a data-nav class="foot-link" href="services.html#ai">AI &amp; Automation</a><a data-nav class="foot-link" href="services.html#data">Data Science &amp; ML</a><a data-nav class="foot-link" href="services.html#web">Web &amp; App</a><a data-nav class="foot-link" href="services.html#network">Networking</a><a data-nav class="foot-link" href="services.html#design">Design</a><a data-nav class="foot-link" href="services.html#it">IT Consulting</a></div>' +
           '<div><h4 class="text-white font-semibold mb-3">Get in touch</h4>' +
