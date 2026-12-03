@@ -26,6 +26,9 @@
   $$('[data-href="intro"]').forEach(function (a) {
     if (C.introVideo) a.href = C.introVideo; else a.classList.add('hidden');
   });
+  $$('[data-href="portfolio"]').forEach(function (a) {
+    if (C.portfolio) a.href = C.portfolio; else a.classList.add('hidden');
+  });
 
   /* 3. Scroll reveal */
   var reveals = $$('.reveal');
