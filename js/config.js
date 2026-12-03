@@ -18,6 +18,7 @@ window.AETHER_CONFIG = {
   address: "",      // e.g. "Lahore, Pakistan"
   hours: "",        // e.g. "Mon - Fri, 9:00 AM - 6:00 PM"
   introVideo: "",   // YouTube link for the "Watch Intro" button (hidden while empty)
+  portfolio: "assets/aether-nova-portfolio.pdf",  // Company portfolio PDF for the download links (hidden while empty)
 
   // Contact form: get a free access key at https://web3forms.com (enter the email above).
   // While empty, the form falls back to opening the visitor's email app.
