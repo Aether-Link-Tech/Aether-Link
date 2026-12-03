@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects | Aether Nova</title>
-  <meta name="description" content="Projects built by Aether Nova: advanced RAG systems, an AI productivity mobile app, data science and machine learning pipelines.">
+  <meta name="description" content="Projects built by Aether Nova: a real-time safety supervisor for AI robotics on QNX, a private enterprise RAG platform, an attendance and field management app, machine learning and data science.">
   <meta name="theme-color" content="#1d4ed8">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Aether Nova">
   <meta property="og:title" content="Projects | Aether Nova">
-  <meta property="og:description" content="Projects built by Aether Nova: advanced RAG systems, an AI productivity mobile app, data science and machine learning pipelines.">
+  <meta property="og:description" content="Projects built by Aether Nova: a real-time safety supervisor for AI robotics on QNX, a private enterprise RAG platform, an attendance and field management app, machine learning and data science.">
   <meta property="og:image" content="https://aether-link-tech.github.io/Aether-Link/assets/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
@@ -29,7 +29,8 @@
     <div class="relative mx-auto max-w-6xl px-4">
       <p class="text-xs text-muted mb-3"><a data-nav href="index.html" class="text-brand hover:underline">Home</a> / Projects</p>
       <h1 class="text-4xl sm:text-5xl font-bold leading-tight">Projects we have <span class="text-brand">built</span></h1>
-      <p class="mt-3 max-w-xl text-muted">From AI assistants to machine learning pipelines, here is a look at our work. Like what you see? We can build something similar for you.</p>
+      <p class="mt-3 max-w-xl text-muted">Real projects with live demos and public code: AI safety for robotics, private document AI, mobile apps, machine learning and data science. Each one shows its current status.</p>
+      <a data-href="portfolio" href="#" target="_blank" rel="noopener" class="btn btn-outline mt-6"><span data-icon="download" class="block w-4 h-4"></span> Company Portfolio (PDF)</a>
     </div>
   </section>
 
@@ -37,44 +38,112 @@
     <div class="mx-auto max-w-6xl px-4">
       <div class="flex flex-wrap gap-2.5 mb-7" role="group" aria-label="Filter projects">
         <button class="filter-btn on px-5 py-2 rounded-full border-[1.5px] border-line bg-surface text-sm font-medium" data-f="all" aria-pressed="true">All</button>
-        <button class="filter-btn px-5 py-2 rounded-full border-[1.5px] border-line bg-surface text-sm font-medium" data-f="ai" aria-pressed="false">AI &amp; LLM</button>
+        <button class="filter-btn px-5 py-2 rounded-full border-[1.5px] border-line bg-surface text-sm font-medium" data-f="ai" aria-pressed="false">AI &amp; Agents</button>
+        <button class="filter-btn px-5 py-2 rounded-full border-[1.5px] border-line bg-surface text-sm font-medium" data-f="robotics" aria-pressed="false">Robotics &amp; Real-time</button>
         <button class="filter-btn px-5 py-2 rounded-full border-[1.5px] border-line bg-surface text-sm font-medium" data-f="mobile" aria-pressed="false">Mobile Apps</button>
+        <button class="filter-btn px-5 py-2 rounded-full border-[1.5px] border-line bg-surface text-sm font-medium" data-f="ml" aria-pressed="false">Machine Learning</button>
         <button class="filter-btn px-5 py-2 rounded-full border-[1.5px] border-line bg-surface text-sm font-medium" data-f="data" aria-pressed="false">Data Science</button>
-        <button class="filter-btn px-5 py-2 rounded-full border-[1.5px] border-line bg-surface text-sm font-medium" data-f="ml" aria-pressed="false">ML Engineering</button>
       </div>
 
       <div class="grid gap-6 md:grid-cols-2">
-        <article data-cat="ai" class="lift reveal relative overflow-hidden flex flex-col bg-surface border border-line rounded-2xl p-6 shadow-soft">
+
+        <!-- Interlock RT -->
+        <article data-cat="robotics" class="lift reveal relative overflow-hidden flex flex-col bg-surface border border-line rounded-2xl p-6 shadow-soft">
+          <div class="thumb grid place-items-center" style="--c1:#1d4ed8;--c2:#6d28d9"><span data-icon="shield" class="relative z-10 block w-16 h-16 text-white"></span></div>
+          <div class="flex flex-wrap gap-2 mb-2"><span class="text-[11px] font-semibold text-brand bg-brand/10 px-3 py-0.5 rounded-full">Robotics &amp; Real-time</span><span class="text-[11px] font-semibold text-violet-700 dark:text-violet-300 bg-violet-500/10 px-3 py-0.5 rounded-full">QNX Global Hackathon 2026</span></div>
+          <h3 class="text-lg font-semibold mb-1">Interlock RT: real-time safety supervisor for AI robotics</h3>
+          <p class="text-sm text-muted">AI motion planners can propose unsafe moves, and the AI itself can crash mid-move. Interlock RT sits between the AI and the robot on QNX 8.0. It checks every proposed move against safety rules in about 1 µs, executes only approved moves, and brakes the robot to a safe stop if the AI goes silent, a safety process fails, or a person steps into its path.</p>
+          <ul class="text-sm text-muted mt-3 space-y-1 list-disc pl-5 flex-1">
+            <li>AI failure detected in about 200 ms; braking starts in the same millisecond.</li>
+            <li>Brakes 0.2–1.1 ms after a person is detected in the path (20 of 20 trials).</li>
+            <li>3,000 fuzzed messages, with no unsafe message accepted and no crashes.</li>
+          </ul>
+          <div class="flex flex-wrap gap-1.5 mt-4"><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">QNX 8.0</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">C</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Real-time</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Ollama</span></div>
+          <div class="flex flex-wrap gap-x-5 gap-y-2 mt-4 text-sm font-semibold">
+            <a href="https://youtu.be/z8XdlXNV1Dk" target="_blank" rel="noopener" class="text-brand hover:underline">Demo video ↗</a>
+            <a href="https://muhammad-ayyan-aieng.github.io/QNX-Global-Hackathon-2026/" target="_blank" rel="noopener" class="text-brand hover:underline">Try it in your browser ↗</a>
+            <a href="https://github.com/Muhammad-Ayyan-aieng/QNX-Global-Hackathon-2026" target="_blank" rel="noopener" class="text-brand hover:underline">Code ↗</a>
+          </div>
+          <a data-nav href="contact.html?service=ai&amp;project=Interlock%20RT" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:gap-3 transition-all">Build something like this <span data-icon="arrow" class="block w-3.5 h-3.5"></span></a>
+        </article>
+
+        <!-- Enterprise RAG -->
+        <article data-cat="ai" style="--d:0.08s" class="lift reveal relative overflow-hidden flex flex-col bg-surface border border-line rounded-2xl p-6 shadow-soft">
           <div class="thumb grid place-items-center" style="--c1:#1769ff;--c2:#06214f"><span data-icon="rag" class="relative z-10 block w-16 h-16 text-white"></span></div>
-          <span class="self-start text-[11px] font-semibold text-brand bg-brand/10 px-3 py-0.5 rounded-full mb-2">AI &amp; LLM</span>
-          <h3 class="text-lg font-semibold mb-1">Advanced RAG Knowledge Assistant</h3>
-          <p class="text-sm text-muted flex-1">An AI assistant that answers questions from a company&#39;s own documents, with sources for every answer. Built on an advanced retrieval-augmented generation (RAG) pipeline that keeps answers accurate and grounded.</p>
-          <div class="flex flex-wrap gap-1.5 mt-4"><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">LLMs</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Vector search</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Python</span></div>
-          <a data-nav href="contact.html?service=ai&amp;project=Advanced%20RAG%20Knowledge%20Assistant" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:gap-3 transition-all">Build something like this <span data-icon="arrow" class="block w-3.5 h-3.5"></span></a>
+          <div class="flex flex-wrap gap-2 mb-2"><span class="text-[11px] font-semibold text-brand bg-brand/10 px-3 py-0.5 rounded-full">AI &amp; Agents</span><span class="text-[11px] font-semibold text-amber-700 dark:text-amber-300 bg-amber-500/10 px-3 py-0.5 rounded-full">In development · Sprint 1</span></div>
+          <h3 class="text-lg font-semibold mb-1">Enterprise RAG Platform: private, offline document intelligence</h3>
+          <p class="text-sm text-muted">A privacy-first retrieval-augmented generation (RAG) platform for sensitive internal documents. It runs fully on local infrastructure, so no data goes to cloud AI services.</p>
+          <ul class="text-sm text-muted mt-3 space-y-1 list-disc pl-5 flex-1">
+            <li><b class="text-ink">Built:</b> document-level access control enforced in the database (PostgreSQL row-level security).</li>
+            <li><b class="text-ink">Built:</b> PDF, DOCX and TXT upload with validation, plus an ingestion and embedding pipeline.</li>
+            <li><b class="text-ink">Built:</b> semantic search that checks permissions on every retrieved chunk.</li>
+            <li><b class="text-ink">Planned:</b> local LLM answers (Qwen3), re-ranking, page-level citations, OCR.</li>
+          </ul>
+          <div class="flex flex-wrap gap-1.5 mt-4"><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">FastAPI</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">PostgreSQL 17</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">ChromaDB</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Ollama</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Docker</span></div>
+          <div class="flex flex-wrap gap-x-5 gap-y-2 mt-4 text-sm font-semibold">
+            <a href="https://github.com/Aether-Link-Tech/RAG-Model" target="_blank" rel="noopener" class="text-brand hover:underline">Code ↗</a>
+          </div>
+          <a data-nav href="contact.html?service=ai&amp;project=Enterprise%20RAG%20Platform" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:gap-3 transition-all">Build something like this <span data-icon="arrow" class="block w-3.5 h-3.5"></span></a>
         </article>
-        <article data-cat="mobile" style="--d:0.08s" class="lift reveal relative overflow-hidden flex flex-col bg-surface border border-line rounded-2xl p-6 shadow-soft">
-          <div class="thumb grid place-items-center" style="--c1:#00b4a6;--c2:#1769ff"><span data-icon="mobile" class="relative z-10 block w-16 h-16 text-white"></span></div>
-          <span class="self-start text-[11px] font-semibold text-brand bg-brand/10 px-3 py-0.5 rounded-full mb-2">Mobile App</span>
-          <h3 class="text-lg font-semibold mb-1">AI Productivity Mobile App</h3>
-          <p class="text-sm text-muted flex-1">A smart assistant in your pocket: it schedules meetings, summarises long reports into key points and drafts replies to your emails, all from one app.</p>
-          <div class="flex flex-wrap gap-1.5 mt-4"><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Mobile</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">AI assistant</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Calendar &amp; email</span></div>
-          <a data-nav href="contact.html?service=web&amp;project=AI%20Productivity%20Mobile%20App" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:gap-3 transition-all">Build something like this <span data-icon="arrow" class="block w-3.5 h-3.5"></span></a>
+
+        <!-- SAIBAAN Connect -->
+        <article data-cat="mobile" class="lift reveal relative overflow-hidden flex flex-col bg-surface border border-line rounded-2xl p-6 shadow-soft">
+          <div class="thumb grid place-items-center" style="--c1:#0891b2;--c2:#1d4ed8"><span data-icon="mobile" class="relative z-10 block w-16 h-16 text-white"></span></div>
+          <div class="flex flex-wrap gap-2 mb-2"><span class="text-[11px] font-semibold text-brand bg-brand/10 px-3 py-0.5 rounded-full">Mobile App</span><span class="text-[11px] font-semibold text-amber-700 dark:text-amber-300 bg-amber-500/10 px-3 py-0.5 rounded-full">Preparing for rollout</span></div>
+          <h3 class="text-lg font-semibold mb-1">SAIBAAN Connect: attendance and field management app</h3>
+          <p class="text-sm text-muted">Built for SAIBAAN Development Organization. An Android-first app for employee attendance and field operations.</p>
+          <ul class="text-sm text-muted mt-3 space-y-1 list-disc pl-5 flex-1">
+            <li>Self-registration with HR approval; fingerprint or face check-in.</li>
+            <li>GPS geofenced sites, offline mode with automatic sync, site photos.</li>
+            <li>Leave requests with multi-level approval, push notifications, admin panel with audit log.</li>
+            <li>Tested with 43 end-to-end checks, 18 app tests and backend unit tests.</li>
+          </ul>
+          <div class="flex flex-wrap gap-1.5 mt-4"><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Flutter</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Firebase</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Cloud Functions</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">TypeScript</span></div>
+          <div class="flex flex-wrap gap-x-5 gap-y-2 mt-4 text-sm font-semibold">
+            <a href="https://github.com/Aether-Link-Tech/Saiban-Connect" target="_blank" rel="noopener" class="text-brand hover:underline">Code ↗</a>
+          </div>
+          <a data-nav href="contact.html?service=web&amp;project=SAIBAAN%20Connect" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:gap-3 transition-all">Build something like this <span data-icon="arrow" class="block w-3.5 h-3.5"></span></a>
         </article>
-        <article data-cat="data" class="lift reveal relative overflow-hidden flex flex-col bg-surface border border-line rounded-2xl p-6 shadow-soft">
-          <div class="thumb grid place-items-center" style="--c1:#7b61ff;--c2:#1769ff"><span data-icon="chart" class="relative z-10 block w-16 h-16 text-white"></span></div>
-          <span class="self-start text-[11px] font-semibold text-brand bg-brand/10 px-3 py-0.5 rounded-full mb-2">Data Science</span>
-          <h3 class="text-lg font-semibold mb-1">Data Science &amp; Analytics</h3>
-          <p class="text-sm text-muted flex-1">Turning raw business data into clear answers: cleaning and exploring data, building forecasts and presenting the results in easy-to-read dashboards.</p>
-          <div class="flex flex-wrap gap-1.5 mt-4"><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Python</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Analytics</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Dashboards</span></div>
-          <a data-nav href="contact.html?service=data&amp;project=Data%20Science%20%26%20Analytics" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:gap-3 transition-all">Build something like this <span data-icon="arrow" class="block w-3.5 h-3.5"></span></a>
-        </article>
+
+        <!-- Accident Severity -->
         <article data-cat="ml" style="--d:0.08s" class="lift reveal relative overflow-hidden flex flex-col bg-surface border border-line rounded-2xl p-6 shadow-soft">
           <div class="thumb grid place-items-center" style="--c1:#0a2f6e;--c2:#2f7bff"><span data-icon="flow" class="relative z-10 block w-16 h-16 text-white"></span></div>
-          <span class="self-start text-[11px] font-semibold text-brand bg-brand/10 px-3 py-0.5 rounded-full mb-2">ML Engineering</span>
-          <h3 class="text-lg font-semibold mb-1">End-to-End ML Pipeline</h3>
-          <p class="text-sm text-muted flex-1">An automated machine learning pipeline that takes data from ingestion and feature engineering through training, evaluation and deployment, so models stay up to date.</p>
-          <div class="flex flex-wrap gap-1.5 mt-4"><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">MLOps</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Model training</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Deployment</span></div>
-          <a data-nav href="contact.html?service=data&amp;project=End-to-End%20ML%20Pipeline" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:gap-3 transition-all">Build something like this <span data-icon="arrow" class="block w-3.5 h-3.5"></span></a>
+          <div class="flex flex-wrap gap-2 mb-2"><span class="text-[11px] font-semibold text-brand bg-brand/10 px-3 py-0.5 rounded-full">Machine Learning</span><span class="text-[11px] font-semibold text-emerald-700 dark:text-emerald-300 bg-emerald-500/10 px-3 py-0.5 rounded-full">Deployed and working</span></div>
+          <h3 class="text-lg font-semibold mb-1">Accident Severity Prediction: machine learning at scale</h3>
+          <p class="text-sm text-muted flex-1">An XGBoost model trained on about 7.7 million US accident records predicts the severity level (less severe, moderate, severe or serious). It returns the probability of each class and a written explanation. The team built the full pipeline, from data cleaning to deployment.</p>
+          <div class="flex flex-wrap gap-1.5 mt-4"><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Python</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">XGBoost</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">FastAPI</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Render</span></div>
+          <div class="flex flex-wrap gap-x-5 gap-y-2 mt-4 text-sm font-semibold">
+            <a href="https://xg-boost-model-frontend.vercel.app" target="_blank" rel="noopener" class="text-brand hover:underline">Live demo ↗</a>
+            <a href="https://github.com/Muhammad-Ayyan-aieng/XG-Boost-Model" target="_blank" rel="noopener" class="text-brand hover:underline">Code ↗</a>
+          </div>
+          <p class="text-xs text-muted mt-1.5">The first prediction can take about a minute while the server wakes up.</p>
+          <a data-nav href="contact.html?service=data&amp;project=Accident%20Severity%20Prediction" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:gap-3 transition-all">Build something like this <span data-icon="arrow" class="block w-3.5 h-3.5"></span></a>
+        </article>
+
+        <!-- Gemma 4 agent -->
+        <article data-cat="ai" class="lift reveal relative overflow-hidden flex flex-col bg-surface border border-line rounded-2xl p-6 shadow-soft">
+          <div class="thumb grid place-items-center" style="--c1:#6d28d9;--c2:#0b1226"><span data-icon="code" class="relative z-10 block w-16 h-16 text-white"></span></div>
+          <div class="flex flex-wrap gap-2 mb-2"><span class="text-[11px] font-semibold text-brand bg-brand/10 px-3 py-0.5 rounded-full">AI &amp; Agents</span><span class="text-[11px] font-semibold text-violet-700 dark:text-violet-300 bg-violet-500/10 px-3 py-0.5 rounded-full">Kaggle competition 2026</span></div>
+          <h3 class="text-lg font-semibold mb-1">Gemma 4 Developer Agent: autonomous software engineering agent</h3>
+          <p class="text-sm text-muted flex-1">Built for Google's Gemma 4 Developer Agent Competition on Kaggle. Given a real Python repository and a GitHub issue, the agent explores the code, finds the cause, edits the source, checks its fix and submits a patch. 22 measured agent versions, a dedicated test bench and a LoRA fine-tuning experiment, all run fully offline on 4× NVIDIA L4 GPUs within a 12-hour limit.</p>
+          <div class="flex flex-wrap gap-1.5 mt-4"><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Gemma 4 31B</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">vLLM</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Python</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">LoRA</span></div>
+          <div class="flex flex-wrap gap-x-5 gap-y-2 mt-4 text-sm font-semibold">
+            <a href="https://github.com/Muhammad-Ayyan-aieng/gemma-4-developer-agent" target="_blank" rel="noopener" class="text-brand hover:underline">Code ↗</a>
+          </div>
+          <a data-nav href="contact.html?service=ai&amp;project=Gemma%204%20Developer%20Agent" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:gap-3 transition-all">Build something like this <span data-icon="arrow" class="block w-3.5 h-3.5"></span></a>
+        </article>
+
+        <!-- US Accidents analysis -->
+        <article data-cat="data" style="--d:0.08s" class="lift reveal relative overflow-hidden flex flex-col bg-surface border border-line rounded-2xl p-6 shadow-soft">
+          <div class="thumb grid place-items-center" style="--c1:#7b61ff;--c2:#1769ff"><span data-icon="chart" class="relative z-10 block w-16 h-16 text-white"></span></div>
+          <div class="flex flex-wrap gap-2 mb-2"><span class="text-[11px] font-semibold text-brand bg-brand/10 px-3 py-0.5 rounded-full">Data Science</span><span class="text-[11px] font-semibold text-brand bg-brand/10 px-3 py-0.5 rounded-full">Academic research</span></div>
+          <h3 class="text-lg font-semibold mb-1">US Accidents Analysis: Georgia vs Connecticut</h3>
+          <p class="text-sm text-muted flex-1">A complete data science workflow on the US Accidents dataset: cleaning, statistical analysis, text analysis of accident descriptions, comparisons by road, city, county and season, a state-by-state comparison and visualisation.</p>
+          <div class="flex flex-wrap gap-1.5 mt-4"><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Pandas</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Scikit-learn</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">SciPy</span><span class="text-[11px] font-medium text-muted border border-line rounded-full px-2.5 py-0.5">Matplotlib</span></div>
+          <div class="flex flex-wrap gap-x-5 gap-y-2 mt-4 text-sm font-semibold">
+            <a href="https://github.com/Muhammad-Ayyan-aieng/Data-Science" target="_blank" rel="noopener" class="text-brand hover:underline">Code ↗</a>
+          </div>
+          <a data-nav href="contact.html?service=data&amp;project=US%20Accidents%20Analysis" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:gap-3 transition-all">Build something like this <span data-icon="arrow" class="block w-3.5 h-3.5"></span></a>
         </article>
       </div>
 
