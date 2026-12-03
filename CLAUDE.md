@@ -14,13 +14,13 @@ Live: https://aether-link-tech.github.io/Aether-Link/  ·  Repo: https://github.
 ## Files
 | File | Purpose |
 |---|---|
-| `js/config.js` | **Single source of truth** for email, phone, WhatsApp, address, hours, intro video, Web3Forms key, social links. Empty string = hidden everywhere. |
+| `js/config.js` | **Single source of truth** for email, phone, WhatsApp, address, hours, intro video, portfolio PDF path, Web3Forms key, social links. Empty string = hidden everywhere. |
 | `js/components.js` | NAV array (menu + dropdowns), header, footer, dark-mode toggle, mobile menu, back-to-top. |
 | `js/main.js` | Icon filling, contact details from config, scroll reveal, project filters, contact form (Web3Forms, mailto fallback), `?service=` / `?project=` prefill. |
 | `js/icons.js` | Inline SVG icon map. Use `<span data-icon="name" class="block w-6 h-6"></span>`. |
 | `js/tailwind-config.js` | Theme (colours as CSS-variable RGB triplets; fonts: Inter body, Plus Jakarta Sans headings `font-head`, Archivo expanded wordmark `font-display`). Sets the CDN's `tailwind.config`; also exports via `module.exports` in case a CLI build is added later. |
 | `css/styles.css` | Light/dark CSS variables, `.wordmark`, `.text-grad`, buttons (`.btn-*`), `.lift` cards with cursor spotlight, header + scroll progress, hero orbit animation, `.marquee`, `.grid-bg`/`.glow`/`.watermark` backgrounds, `.band`, `.reveal`, form `.field`. |
-| `assets/` | `logo.svg` (Aether Nova symbol, hand-traced vector of `brand/aether-nova-symbol.jpg`; used for header, footer, favicon, hero and watermark), `brand/` (the owner's original logo JPEGs: stacked, horizontal, symbol), `og-image.png` (1200x630 share image made from the stacked logo). |
+| `assets/` | `logo.svg` (Aether Nova symbol, hand-traced vector of `brand/aether-nova-symbol.jpg`; used for header, footer, favicon, hero and watermark), `brand/` (the owner's original logo JPEGs: stacked, horizontal, symbol), `og-image.png` (1200x630 share image made from the stacked logo), `aether-nova-portfolio.pdf` (7-page company portfolio, linked from the footer and the About page via `config.portfolio`; the owner keeps its HTML source outside the repo, so regenerate and replace the PDF when projects or contact details change). |
 | `404.html`, `robots.txt`, `sitemap.xml`, `.nojekyll` | Pages/SEO support. |
 
 ## Conventions
