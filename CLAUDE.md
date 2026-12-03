@@ -52,8 +52,8 @@ Web3Forms (free, 250 submissions/month). Messages are emailed to the inbox that 
 ## Pending / known TODOs
 - Custom domain not bought yet. When it is: set it in Pages settings, update `robots.txt`, `sitemap.xml`, `og:image` URLs in every page, and `email` in config.js.
 - Blog / guides on resources.html are "Coming soon" with no real articles.
-- Data Science and ML Pipeline project descriptions are generic; ask the owner for specifics.
-- Phone, WhatsApp, address, hours, intro video: not provided yet (hidden).
+- projects.html lists only real projects with honest status badges (deployed / in development / competition). Keep the portfolio PDF in sync when a project changes.
+- Phone, hours, intro video: not provided yet (hidden). WhatsApp, address (Mansehra) and Instagram are set in config.js.
 
 ---
 
