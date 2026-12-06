@@ -28,6 +28,6 @@ window.AETHER_CONFIG = {
   social: {
     linkedin: "https://www.linkedin.com/company/135697817/",
     github: "https://github.com/Aether-Link-Tech",
-    instagram: "https://www.instagram.com/aether_link_official/"
+    instagram: "https://www.instagram.com/aether_nova_official/"
   }
 };
